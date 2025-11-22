@@ -8,35 +8,35 @@ A structured learning path for Claude AI concepts, ordered from foundational to 
 
 ```mermaid
 flowchart TD
-    subgraph Phase1["Phase 1: Foundations"]
+    subgraph Phase1["Phase 1 - Foundations"]
         A[1. Claude 4 Models] --> B[2. Prompt Engineering]
         B --> C[3. API/SDKs]
     end
 
-    subgraph Phase2["Phase 2: Core Capabilities"]
+    subgraph Phase2["Phase 2 - Core Capabilities"]
         D[4. Vision]
         E[5. Tool Use]
         F[6. Extended Thinking]
     end
 
-    subgraph Phase3["Phase 3: Optimization"]
+    subgraph Phase3["Phase 3 - Optimization"]
         G[7. Prompt Caching]
         H[8. Evaluations]
     end
 
-    subgraph Phase4["Phase 4: Advanced Patterns"]
+    subgraph Phase4["Phase 4 - Advanced Patterns"]
         I[9. RAG]
         J[10. MCP]
     end
 
-    subgraph Phase5["Phase 5: Agents & Automation"]
+    subgraph Phase5["Phase 5 - Agents & Automation"]
         K[11. Agents]
         L[12. Computer Use]
         M[13. Claude Code]
         N[14. Skills]
     end
 
-    subgraph Phase6["Phase 6: Practical"]
+    subgraph Phase6["Phase 6 - Practical"]
         O[15. Hackathon Guide]
     end
 
