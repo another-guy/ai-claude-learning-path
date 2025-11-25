@@ -76,6 +76,18 @@ flowchart TD
 
 ---
 
+## Pre-Phase: AI Fluency (Optional Foundation)
+
+For those new to AI or teaching AI concepts, these foundational courses provide essential context:
+
+**Anthropic Official Courses (Skilljar):**
+- [ ] 🎓 [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/)
+- [ ] 🎓 [AI Fluency for Students](https://anthropic.skilljar.com/)
+- [ ] 🎓 [AI Fluency for Educators](https://anthropic.skilljar.com/)
+- [ ] 🎓 [Teaching AI Fluency](https://anthropic.skilljar.com/)
+
+---
+
 ## Phase 1: Foundations
 
 ### 1. Claude 4 Models
@@ -98,6 +110,11 @@ Core skill for effectively communicating with Claude. Learn techniques for clear
 
 ### 3. API/SDKs
 How to programmatically interact with Claude. Essential for building any application.
+
+**Anthropic Official Courses (Skilljar):**
+- [ ] 🎓 [Building with the Claude API](https://anthropic.skilljar.com/)
+- [ ] 🎓 [Claude with Amazon Bedrock](https://anthropic.skilljar.com/)
+- [ ] 🎓 [Claude with Google Cloud's Vertex AI](https://anthropic.skilljar.com/)
 
 **Resources:**
 - [ ] 📄 [Get Started - Claude Docs](https://docs.claude.com/en/docs/get-started)
@@ -177,6 +194,10 @@ Combining Claude with external knowledge bases for more accurate, up-to-date res
 ### 10. Model Context Protocol (MCP)
 Standardized protocol for connecting Claude to external data sources and tools.
 
+**Anthropic Official Courses (Skilljar):**
+- [ ] 🎓 [Introduction to Model Context Protocol](https://anthropic.skilljar.com/)
+- [ ] 🎓 [Model Context Protocol: Advanced Topics](https://anthropic.skilljar.com/)
+
 **Resources:**
 - [ ] 📄 [MCP - Claude Docs](https://docs.claude.com/en/docs/mcp)
 - [ ] 📄 [Introducing MCP - Anthropic](https://www.anthropic.com/news/model-context-protocol)
@@ -210,6 +231,9 @@ Enabling Claude to interact with desktop applications and web browsers.
 
 ### 13. Claude Code
 Anthropic's CLI agent for software engineering tasks.
+
+**Anthropic Official Courses (Skilljar):**
+- [ ] 🎓 [Claude Code in Action](https://anthropic.skilljar.com/)
 
 **Resources:**
 - [ ] 📄 [CLI Reference - Claude Docs](https://docs.claude.com/en/docs/claude-code/cli-reference)
