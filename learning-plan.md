@@ -8,38 +8,46 @@ A structured learning path for Claude AI concepts, ordered from foundational to 
 
 ```mermaid
 flowchart TD
-    subgraph Phase1["Phase 1 - Foundations"]
-        A[1 - Claude 4 Models] --> B[2 - Prompt Engineering]
-        B --> C[3 - API/SDKs]
+    subgraph PrePhase["🎓 Pre-Phase: AI Fluency (Optional Foundation)"]
+        P1[🎓 AI Fluency: Framework & Foundations]
+        P2[🎓 AI Fluency for Students]
+        P3[🎓 AI Fluency for Educators]
+        P4[🎓 Teaching AI Fluency]
     end
 
-    subgraph Phase2["Phase 2 - Core Capabilities"]
-        D[4 - Vision]
-        E[5 - Tool Use]
-        F[6 - Extended Thinking]
+    subgraph Phase1["🏗️ Phase 1: Foundations"]
+        A[🤖 1 - Claude 4 Models] --> B[✍️ 2 - Prompt Engineering]
+        B --> C[🔌 3 - API/SDKs]
     end
 
-    subgraph Phase3["Phase 3 - Optimization"]
-        G[7 - Prompt Caching]
-        H[8 - Evaluations]
+    subgraph Phase2["⚙️ Phase 2: Core Capabilities"]
+        D[👁️ 4 - Vision]
+        E[🔧 5 - Tool Use]
+        F[🧠 6 - Extended Thinking]
     end
 
-    subgraph Phase4["Phase 4 - Advanced Patterns"]
-        I[9 - RAG]
-        J[10 - MCP]
+    subgraph Phase3["⚡ Phase 3: Optimization"]
+        G[💾 7 - Prompt Caching]
+        H[📊 8 - Evaluations]
     end
 
-    subgraph Phase5["Phase 5 - Agents & Automation"]
-        K[11 - Agents]
-        L[12 - Computer Use]
-        M[13 - Claude Code]
-        N[14 - Skills]
+    subgraph Phase4["🧩 Phase 4: Advanced Patterns"]
+        I[🔍 9 - RAG]
+        J[🔗 10 - MCP]
     end
 
-    subgraph Phase6["Phase 6 - Practical"]
-        O[15 - Hackathon Guide]
+    subgraph Phase5["🤖 Phase 5: Agents & Automation"]
+        K[🦾 11 - Agents]
+        L[🖥️ 12 - Computer Use]
+        M[💻 13 - Claude Code]
+        N[⭐ 14 - Skills]
     end
 
+    subgraph Phase6["🛠️ Phase 6: Practical Application"]
+        O[🚀 15 - Hackathon Guide]
+    end
+
+    P1 & P2 & P3 & P4 -.->|Optional| A
     C --> D & E & F
     D & E & F --> G & H
     G & H --> I & J
@@ -76,7 +84,7 @@ flowchart TD
 
 ---
 
-## Pre-Phase: AI Fluency (Optional Foundation)
+## 🎓 Pre-Phase: AI Fluency (Optional Foundation)
 
 For those new to AI or teaching AI concepts, these foundational courses provide essential context:
 
@@ -88,7 +96,7 @@ For those new to AI or teaching AI concepts, these foundational courses provide 
 
 ---
 
-## Phase 1: Foundations
+## 🏗️ Phase 1: Foundations
 
 ### 1. Claude 4 Models
 Understanding the model family, capabilities, and differences between Haiku, Sonnet, and Opus variants.
@@ -124,7 +132,7 @@ How to programmatically interact with Claude. Essential for building any applica
 
 ---
 
-## Phase 2: Core Capabilities
+## ⚙️ Phase 2: Core Capabilities
 
 ### 4. Vision
 Understanding Claude's multimodal capabilities for image analysis and processing.
@@ -157,7 +165,7 @@ Leveraging Claude's ability to reason through complex problems step-by-step.
 
 ---
 
-## Phase 3: Optimization
+## ⚡ Phase 3: Optimization
 
 ### 7. Prompt Caching
 Reduce latency and costs by caching repeated context in conversations.
@@ -179,7 +187,7 @@ Measuring and improving Claude's performance for your specific use cases.
 
 ---
 
-## Phase 4: Advanced Patterns
+## 🧩 Phase 4: Advanced Patterns
 
 ### 9. Retrieval Augmented Generation (RAG)
 Combining Claude with external knowledge bases for more accurate, up-to-date responses.
@@ -208,7 +216,7 @@ Standardized protocol for connecting Claude to external data sources and tools.
 
 ---
 
-## Phase 5: Agents & Automation
+## 🤖 Phase 5: Agents & Automation
 
 ### 11. Agents
 Building autonomous systems that can plan, reason, and execute multi-step tasks.
@@ -253,7 +261,7 @@ Extending Claude Code with custom capabilities and workflows.
 
 ---
 
-## Phase 6: Practical Application
+## 🛠️ Phase 6: Practical Application
 
 ### 15. Hackathon Hacker Guide
 Putting it all together - practical tips for building with Claude quickly.
